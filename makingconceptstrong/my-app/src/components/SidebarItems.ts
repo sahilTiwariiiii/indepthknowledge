@@ -1,0 +1,24 @@
+export const sidebaritem=[
+    {
+        headname:'Dashboard',
+        icon:'ure',
+        description:'/'
+    },
+     {
+        headname:'Dashboard1',
+        icon:'url',
+        description:'/df'
+    }
+    ,
+     {
+        headname:'Dashboard3',
+        icon:'url',
+        description:'/dff'
+    }
+    ,
+     {
+        headname:'Dashboard4',
+        icon:'urll',
+        description:'/dfffff'
+    }
+]
